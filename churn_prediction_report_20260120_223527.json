@@ -1,0 +1,21 @@
+{
+    "Project Title": "Customer Churn Prediction System",
+    "Dataset": {
+        "Total Customers": 7043,
+        "Churn Rate": "26.5%",
+        "Features Used": 37,
+        "Training Samples": 5634,
+        "Testing Samples": 1409
+    },
+    "Best Model": {
+        "Algorithm": "Logistic Regression",
+        "Hyperparameters": "{'C': 1.0, 'class_weight': 'balanced', 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': 0.0, 'max_iter': 1000, 'n_jobs': None, 'penalty': 'deprecated', 'random_state': 42, 'solver': 'lbfgs', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}",
+        "Performance": {
+            "Accuracy": "0.7395",
+            "Precision": "0.5060",
+            "Recall": "0.7861",
+            "F1-Score": "0.6157"
+        }
+    },
+    "Business Impact": {
+        "Churners Identified": 
